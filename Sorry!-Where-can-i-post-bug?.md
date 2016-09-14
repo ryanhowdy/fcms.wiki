@@ -1,2 +1,0 @@
-HEllo. 
-I decided to use your system. And revealed the following problem. With the system I have used the Cyrillic alphabet in his name and surname. At the very system it will be displayed incorrectly (like &#1040;&#1085;&#1090;&#10). Probably somewhere problem with encoding? Everywhere can use UTF8?
