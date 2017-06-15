@@ -5,7 +5,4 @@
 **User Documentation**
 * Sections
     * [Family Tree](Family-Tree)
-* [FAQ](FAQ)
-
-**Misc.**
-* 
+* [FAQ](Frequently-Asked-Questions)
