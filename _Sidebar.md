@@ -5,8 +5,7 @@
 **User Documentation**
 * Sections
     * [Family Tree](Family-Tree)
-* FAQ
-    * How to change the Logo
+* [FAQ](FAQ)
 
 **Misc.**
 * 
