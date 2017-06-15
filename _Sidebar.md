@@ -1,5 +1,5 @@
 User Documentation
-* Family Tree
+* [Family Tree](Family-Tree)
 
 Misc.
-* [Contribute](Family-Tree)
+* [Contribute](Contribute)
