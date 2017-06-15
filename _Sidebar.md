@@ -1,7 +1,12 @@
 [**Home**](https://github.com/ryanhowdy/fcms/wiki)
 
+[Contribute](Contribute)
+
 **User Documentation**
-* [Family Tree](Family-Tree)
+* Sections
+    * [Family Tree](Family-Tree)
+* FAQ
+    * How to change the Logo
 
 **Misc.**
-* [Contribute](Contribute)
+* 
