@@ -9,8 +9,14 @@
     1. `sudo apt install nginx`
     2. `sudo apt install php8.1-fpm php-mysql`
     3. Install composer [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
-    
+    4. Install nodejs [?](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04)
+
 6. Setup the laravel project
     1. `cd /var/www/html`
     2. `sudo git clone GIT_REPO_URL`
-
+7. Configure Nginx to work with laravel
+    1. Copy the Nginx config from laravel's site to /etc/nginx/sites-available/default
+    2. Change server_name to your domain or localhost
+    3. change root to `/var/www/html/GIT_REPO_URL/public`
+    4. Make sure the php version matches what was installed above
+    5. `sudo systemctl reload nginx`
