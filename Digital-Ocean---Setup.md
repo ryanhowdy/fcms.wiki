@@ -8,8 +8,9 @@
 5. Install the LEMP stack [?](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-22-04) [?](https://aws.plainenglish.io/deploy-laravel-web-app-in-digitalocean-droplet-with-managed-mysql-fa543dd6e22f)
     1. `sudo apt install nginx`
     2. `sudo apt install php8.1-fpm php-mysql`
-    3. Install composer [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
-    4. Install nodejs [?](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04)
+    3. `sudo apt install php-mbstring php-xml php-bcmath php-curl`
+    4. Install composer [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
+    5. Install nodejs [?](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04)
 
 6. Setup the laravel project
     1. `cd /var/www/html`
