@@ -18,7 +18,11 @@
     3. `composer install`
     4. `cp .env.example .env`
     5. `sudo chown -R $USER:www-data storage`
+    5. `sudo chmod -R 775 storage/`
     6. `sudo chown -R $USER:www-data bootstrap/cache`
+    6. `sudo chmod -R 775 bootstrap/cache`
+    7. `php artisan key:generate`
+
 7. Configure Nginx to work with laravel
     1. Copy the Nginx config from laravel's site to /etc/nginx/sites-available/default
     2. Change server_name to your domain or localhost
