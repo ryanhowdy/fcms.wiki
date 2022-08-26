@@ -16,6 +16,9 @@
     1. `cd /var/www/html`
     2. `sudo git clone GIT_REPO_URL`
     3. `composer install`
+    4. `cp .env.example .env`
+    5. sudo chown -R $USER:www-data storage
+    6. sudo chown -R $USER:www-data bootstrap/cache
 7. Configure Nginx to work with laravel
     1. Copy the Nginx config from laravel's site to /etc/nginx/sites-available/default
     2. Change server_name to your domain or localhost
