@@ -17,7 +17,7 @@
     2. `sudo git clone GIT_REPO_URL`
     3. `composer install`
     4. `cp .env.example .env`
-    5. `sudo chown -R $USER:www-data storage`
+    5. `sudo chown -R $USER:www-data storage` [?](https://stackoverflow.com/questions/23411520/how-to-fix-error-laravel-log-could-not-be-opened)
     5. `sudo chmod -R 775 storage/`
     6. `sudo chown -R $USER:www-data bootstrap/cache`
     6. `sudo chmod -R 775 bootstrap/cache`
