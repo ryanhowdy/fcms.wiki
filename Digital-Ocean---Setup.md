@@ -29,3 +29,5 @@
     3. change root to `/var/www/html/GIT_REPO_URL/public`
     4. Make sure the php version matches what was installed above
     5. `sudo systemctl reload nginx`
+
+[If `npm run dev` is killed unexpectedly, it's probably out of swap space.](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-22-04)
