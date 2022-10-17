@@ -16,8 +16,10 @@
     4. `sudo cp /etc/fstab /etc/fstab.bak`
     5. `echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab`
 
-6. Install the [LAMP](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-22-04) or [LEMP](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-22-04) stack  [?](https://aws.plainenglish.io/deploy-laravel-web-app-in-digitalocean-droplet-with-managed-mysql-fa543dd6e22f)
-    1. `sudo apt install nginx`
+7. Install the [LAMP](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-22-04) or [LEMP](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-22-04) stack  [?](https://aws.plainenglish.io/deploy-laravel-web-app-in-digitalocean-droplet-with-managed-mysql-fa543dd6e22f)
+    1. `sudo apt update`
+    2. `sudo apt install apache2`
+    3. `sudo ufw allow in "Apache Full"`
     2. `sudo apt install php8.1-fpm php-mysql`
     3. `sudo apt install php-mbstring php-xml php-bcmath php-curl`
     4. Install composer [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
