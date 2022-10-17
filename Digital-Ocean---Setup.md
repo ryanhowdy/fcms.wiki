@@ -31,27 +31,33 @@
     1. `sudo mkdir /var/www/fcms`
     2. `sudo chown -R $USER:$USER /var/www/fcms`
     3. `sudo vi /etc/apache2/sites-available/fcms.conf`
-    4. 
-```
-<VirtualHost *:80>
-    ServerName fcms
-    ServerAlias <YOUR_DOMAIN> 
-    ServerAdmin webmaster@localhost
-    DocumentRoot /var/www/fcms
-    ErrorLog ${APACHE_LOG_DIR}/error.log
-    CustomLog ${APACHE_LOG_DIR}/access.log combined
-</VirtualHost>
-```
-    5. `sudo a2ensite fcms`
-    6. `sudo a2dissite 000-default`
-    7. `sudo systemctl reload apache2`
+    ```
+    <VirtualHost *:80>
+        ServerName fcms
+        ServerAlias <YOUR_DOMAIN> 
+        ServerAdmin webmaster@localhost
+        DocumentRoot /var/www/fcms
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+    </VirtualHost>
+    ```
+    4. `sudo a2ensite fcms`
+    5. `sudo a2dissite 000-default`
+    6. `sudo systemctl reload apache2`
 
 9. Add rest of things laravel needs
-    1. `sudo apt install php-mbstring php-xml php-bcmath php-curl`
-    2. Install composer [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
-    3. Install nodejs [?](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04)
+    1. `sudo apt update`
+    2. `sudo apt install php-mbstring php-xml php-bcmath php-curl`
+    3. `sudo apt install php-cli unzip` [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
+    4. `cd ~`
+    5. `curl -sS https://getcomposer.org/installer -o /tmp/composer-setup.php`
+    6. `sudo php /tmp/composer-setup.php --install-dir=/usr/local/bin --filename=composer`
+    7. `cd ~`
+    8. `curl -sL https://deb.nodesource.com/setup_18.x -o nodesource_setup.sh` [?](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04)
+    9. `sudo bash nodesource_setup.sh`
+    10. `sudo apt install nodejs`
 
-6. Setup the laravel project
+10. Setup the laravel project
     1. `cd /var/www/html`
     2. `sudo git clone GIT_REPO_URL`
     3. `composer install`
@@ -61,12 +67,3 @@
     6. ~~`sudo chown -R $USER:www-data bootstrap/cache`~~
     6. ~~`sudo chmod -R 775 bootstrap/cache`~~
     7. `php artisan key:generate`
-
-7. Configure Nginx to work with laravel
-    1. Copy the Nginx config from laravel's site to /etc/nginx/sites-available/default
-    2. Change server_name to your domain or localhost
-    3. change root to `/var/www/html/GIT_REPO_URL/public`
-    4. Make sure the php version matches what was installed above
-    5. `sudo systemctl reload nginx`
-
-[If `npm run dev` is killed unexpectedly, it's probably out of swap space.](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-22-04)
