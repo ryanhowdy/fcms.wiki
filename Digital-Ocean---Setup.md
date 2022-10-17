@@ -27,7 +27,7 @@
     8. `sudo mysql_secure_installation`
     9. `sudo apt install php libapache2-mod-php php-mysql`
 
-8. Configure apache vhosts (**this step may need to happen after laravel site is setup)
+8. Configure apache vhosts
     1. `sudo mkdir /var/www/fcms`
     2. `sudo chown -R $USER:$USER /var/www/fcms`
     3. `sudo vi /etc/apache2/sites-available/fcms.conf`
@@ -50,7 +50,8 @@
     ```
     4. `sudo a2ensite fcms`
     5. `sudo a2dissite 000-default`
-    6. `sudo systemctl reload apache2`
+    6. `sudo a2enmod rewrite`
+    7. `sudo systemctl reload apache2`
 
 9. Add rest of things laravel needs
     1. `sudo apt update`
