@@ -20,6 +20,10 @@
     1. `sudo apt update`
     2. `sudo apt install apache2`
     3. `sudo ufw allow in "Apache Full"`
+    4. `sudo apt install mysql-server`
+    5. `sudo mysql`
+    6. `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password by '<ROOT_DB_PASSWORD>';`
+    7. `sudo mysql_secure_installation`
     2. `sudo apt install php8.1-fpm php-mysql`
     3. `sudo apt install php-mbstring php-xml php-bcmath php-curl`
     4. Install composer [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
