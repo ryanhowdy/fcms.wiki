@@ -33,10 +33,17 @@
     3. `sudo vi /etc/apache2/sites-available/fcms.conf`
     ```
     <VirtualHost *:80>
-        ServerName fcms
-        ServerAlias <YOUR_DOMAIN> 
+        ServerName <YOUR_DOMAIN>
+        ServerAlias <YOUR_DOMAIN>
         ServerAdmin webmaster@localhost
-        DocumentRoot /var/www/fcms
+        DocumentRoot /var/www/fcms/public
+
+        <Directory /var/www/fcms/public>
+            Options +FollowSymlinks
+            AllowOverride All
+            Require all granted
+        </Directory>
+
         ErrorLog ${APACHE_LOG_DIR}/error.log
         CustomLog ${APACHE_LOG_DIR}/access.log combined
     </VirtualHost>
