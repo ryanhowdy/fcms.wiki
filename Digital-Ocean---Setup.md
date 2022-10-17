@@ -28,24 +28,28 @@
     9. `sudo apt install php libapache2-mod-php php-mysql`
 
 8. Configure apache vhosts
-    1. `sudo mkdir /var/www/<YOUR_DOMAIN>`
-    2. `sudo chown -R $USER:$USER /var/www/<YOUR_DOMAIN>`
-    3. `sudo vi /etc/apache2/sites-available/<YOUR_DOMAIN>.conf`
-    4. `<VirtualHost *:80>
-    ServerName <YOUR_DOMAIN>
+    1. `sudo mkdir /var/www/fcms`
+    2. `sudo chown -R $USER:$USER /var/www/fcms`
+    3. `sudo vi /etc/apache2/sites-available/fcms.conf`
+    4. 
+```
+<VirtualHost *:80>
+    ServerName fcms
     ServerAlias <YOUR_DOMAIN> 
     ServerAdmin webmaster@localhost
-    DocumentRoot /var/www/<YOUR_DOMAIN>
+    DocumentRoot /var/www/fcms
     ErrorLog ${APACHE_LOG_DIR}/error.log
     CustomLog ${APACHE_LOG_DIR}/access.log combined
-</VirtualHost>`
+</VirtualHost>
+```
+    5. `sudo a2ensite fcms`
+    6. `sudo a2dissite 000-default`
+    7. `sudo systemctl reload apache2`
 
-
-
----
-    3. `sudo apt install php-mbstring php-xml php-bcmath php-curl`
-    4. Install composer [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
-    5. Install nodejs [?](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04)
+9. Add rest of things laravel needs
+    1. `sudo apt install php-mbstring php-xml php-bcmath php-curl`
+    2. Install composer [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
+    3. Install nodejs [?](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04)
 
 6. Setup the laravel project
     1. `cd /var/www/html`
