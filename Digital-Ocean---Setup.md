@@ -9,6 +9,13 @@
     2. `ufw enable`
 
 5. SSH into droplet as XXX user
+6. OPTIONAL - If droplet has less than 1GB ram, [add swap space](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-22-04).
+    1. `sudo fallocate -l 1G /swapfile`
+    2. `sudo chmod 600 /swapfile`
+    3. `sudo mkswap /swapfile`
+    4. `sudo cp /etc/fstab /etc/fstab.bak`
+    5. `echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab`
+
 6. Install the [LAMP](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-22-04) or [LEMP](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-22-04) stack  [?](https://aws.plainenglish.io/deploy-laravel-web-app-in-digitalocean-droplet-with-managed-mysql-fa543dd6e22f)
     1. `sudo apt install nginx`
     2. `sudo apt install php8.1-fpm php-mysql`
