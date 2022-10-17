@@ -23,8 +23,26 @@
     4. `sudo apt install mysql-server`
     5. `sudo mysql`
     6. `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password by '<ROOT_DB_PASSWORD>';`
-    7. `sudo mysql_secure_installation`
-    2. `sudo apt install php8.1-fpm php-mysql`
+    7. `exit`
+    8. `sudo mysql_secure_installation`
+    9. `sudo apt install php libapache2-mod-php php-mysql`
+
+8. Configure apache vhosts
+    1. `sudo mkdir /var/www/<YOUR_DOMAIN>`
+    2. `sudo chown -R $USER:$USER /var/www/<YOUR_DOMAIN>`
+    3. `sudo vi /etc/apache2/sites-available/<YOUR_DOMAIN>.conf`
+    4. `<VirtualHost *:80>
+    ServerName <YOUR_DOMAIN>
+    ServerAlias <YOUR_DOMAIN> 
+    ServerAdmin webmaster@localhost
+    DocumentRoot /var/www/<YOUR_DOMAIN>
+    ErrorLog ${APACHE_LOG_DIR}/error.log
+    CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>`
+
+
+
+---
     3. `sudo apt install php-mbstring php-xml php-bcmath php-curl`
     4. Install composer [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
     5. Install nodejs [?](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04)
