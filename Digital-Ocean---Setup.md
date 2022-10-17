@@ -4,6 +4,10 @@
     1. `adduser XXX`
     2. `usermod -aG sudo XXX`
 
+4. Configure firewall
+    1. `ufw allow OpenSSH`
+    2. `ufw enable`
+    3. 
 4. SSH into droplet as XXX user
 5. Install the LEMP stack [?](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-22-04) [?](https://aws.plainenglish.io/deploy-laravel-web-app-in-digitalocean-droplet-with-managed-mysql-fa543dd6e22f)
     1. `sudo apt install nginx`
