@@ -58,12 +58,13 @@
     10. `sudo apt install nodejs`
 
 10. Setup the laravel project
-    1. `cd /var/www/html`
-    2. `sudo git clone GIT_REPO_URL`
+    1. `cd /var/www/fcms`
+    2. `sudo git clone https://github.com/ryanhowdy/fcms.git .`
     3. `composer install`
-    4. `cp .env.example .env`
-    5. `sudo chown -R $USER:www-data /var/www/html/GIT_REPO_URL` [?](https://stackoverflow.com/questions/23411520/how-to-fix-error-laravel-log-could-not-be-opened)
-    5. ~~`sudo chmod -R 775 storage/`~~
-    6. ~~`sudo chown -R $USER:www-data bootstrap/cache`~~
-    6. ~~`sudo chmod -R 775 bootstrap/cache`~~
-    7. `php artisan key:generate`
+    4. `npm install`
+    5. `cp .env.example .env`
+    6.  `php artisan key:generate`
+    7. `sudo chown -R $USER:www-data storage`
+    8. `sudo chown -R $USER:www-data bootstrap/cache`
+    9. `chmod -R 775 storage`
+    10. `chmod -R 775 bootstrap/cache`
