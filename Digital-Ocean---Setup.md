@@ -55,7 +55,7 @@
 
 9. Add rest of things laravel needs
     1. `sudo apt update`
-    2. `sudo apt install php-mbstring php-xml php-bcmath php-curl`
+    2. `sudo apt install php-mbstring php-xml php-bcmath php-curl php-imagick`
     3. `sudo apt install php-cli unzip` [?](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-22-04-quickstart)
     4. `cd ~`
     5. `curl -sS https://getcomposer.org/installer -o /tmp/composer-setup.php`
