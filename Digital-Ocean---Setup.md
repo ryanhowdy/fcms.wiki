@@ -53,6 +53,11 @@
     6. `sudo a2enmod rewrite`
     7. `sudo systemctl reload apache2`
 
+9. Configure php.ini
+    1. `sudo vi /etc/php/8.1/apache2/php.ini`
+    2. `upload_max_filesize = 64M`
+    3. `post_max_size = 64M`
+
 9. Add rest of things laravel needs
     1. `sudo apt update`
     2. `sudo apt install php-mbstring php-xml php-bcmath php-curl php-imagick`
