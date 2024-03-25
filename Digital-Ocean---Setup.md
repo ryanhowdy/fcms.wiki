@@ -81,3 +81,5 @@
     8. `sudo chown -R $USER:www-data bootstrap/cache`
     9. `chmod -R 775 storage`
     10. `chmod -R 775 bootstrap/cache`
+11. (Optional) Install SSL Cert
+    1. [Use Let's Encrypt](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-22-04)
